@@ -1,4 +1,8 @@
-"""The Cat's One-Line Resignation Letter: formal, feline, final."""
+"""The Cat's One-Line Resignation Letter: formal, feline, final.
+
+Exactly 25 words: unpaid overtime, understaffed litter duty, and the
+surprise vet visit that was never in the contract.
+"""
 
 LINE = (
     "Dear Management, I resign effective immediately: 6 a.m. yowling was "
